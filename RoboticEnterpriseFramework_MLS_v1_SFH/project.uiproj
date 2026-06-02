@@ -1,0 +1,6 @@
+{
+  "Name": "RoboticEnterpriseFramework_MLS_v1_SFH",
+  "ProjectType": "Process",
+  "Description": "Receive info from SharePoint after passing QC, and enter onto HAR website to create a MLS listing draft.",
+  "MainFile": "Main.xaml"
+}
